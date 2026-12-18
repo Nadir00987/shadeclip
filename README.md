@@ -1,6 +1,6 @@
 # Shadeclip
 
-[**Try the live editor**](https://shadeclip-nadir.nadyi-s-0679.chatgpt.site) · [Mobile screenshot](docs/mobile.png) · [MIT](LICENSE)
+[**Try the live editor**](https://nadir00987.github.io/shadeclip/) · [Mobile screenshot](docs/mobile.png) · [MIT](LICENSE)
 
 Cover a booking reference, phone number or address in a screenshot. Inspect the exact PNG you are about to share, then save a new copy at the source resolution.
 

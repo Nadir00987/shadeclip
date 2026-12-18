@@ -4,4 +4,4 @@
 
 Cover private details in a screenshot and export a flattened PNG.
 
-Initial browser release with local sample data, mobile and desktop layouts, automated checks and a [working demo](https://shadeclip-nadir.nadyi-s-0679.chatgpt.site).
+Initial browser release with local sample data, mobile and desktop layouts, automated checks and a [working demo](https://nadir00987.github.io/shadeclip/).
