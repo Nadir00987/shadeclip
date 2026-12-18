@@ -1,0 +1,24 @@
+{
+  "name": "shadeclip",
+  "description": "Cover private details in a screenshot and export a flattened PNG.",
+  "version": "0.1.0",
+  "private": true,
+  "author": "Nadir Nawaz",
+  "license": "MIT",
+  "keywords": [
+    "redaction",
+    "screenshot",
+    "privacy",
+    "image-editor",
+    "canvas"
+  ],
+  "main": "core.js",
+  "scripts": {
+    "test": "node --test",
+    "test:browser": "node scripts/browser.cjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "homepage": "https://shadeclip-nadir.nadyi-s-0679.chatgpt.site"
+}
